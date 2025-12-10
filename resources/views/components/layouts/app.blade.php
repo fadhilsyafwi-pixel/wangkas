@@ -28,7 +28,7 @@
         <div class="sidebar-header position-relative">
           <div class="d-flex justify-content-between align-items-center">
             <div class="logo">
-              <a href="{{ route('dashboard') }}" wire:navigate>SMAN 9</a>
+              <a href="{{ route('dashboard') }}" wire:navigate>SMATERS</a>
             </div>
             <div class="theme-toggle d-flex gap-2 align-items-center mt-2">
               <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"
@@ -110,7 +110,7 @@
               <ul class="submenu">
                 <x-sidebar.submenu-item :active="request()->routeIs('cash-transactions.index')">
                   <x-sidebar.submenu-link :href="route('cash-transactions.index')" wire:navigate>
-                    SPP
+                    Daftar Pembayaran
                   </x-sidebar.submenu-link>
                 </x-sidebar.submenu-item>
 

@@ -22,7 +22,7 @@
             <div class="col-md-6 col-lg-4">
                 <div class="card shadow bio-card p-3">
                     <h5 class="fw-semibold">Nama Sekolah</h5>
-                    <p class="mb-0">SMA Negeri 9 Kota Bogor</p>
+                    <p class="mb-0">SMA Sejahtera 1 Depok </p>
                 </div>
             </div>
 
@@ -30,15 +30,15 @@
             <div class="col-md-6 col-lg-4">
                 <div class="card shadow bio-card p-3">
                     <h5 class="fw-semibold">Alamat</h5>
-                    <p class="mb-0"> Jln Kartini No. 1, Kecamatan Bogor Tengah, Kota Bogor.</p>
+                    <p class="mb-0"> Jl. Anyelir Raya No. 68, Depok Jaya, Pancoran Mas, Kota Depok</p>
                 </div>
             </div>
 
             {{-- Akreditasi --}}
             <div class="col-md-6 col-lg-4">
                 <div class="card shadow bio-card p-3">
-                    <h5 class="fw-semibold">Akreditasi</h5>
-                    <p class="mb-0">A</p>
+                    <h5 class="fw-semibold">NPSN</h5>
+                    <p class="mb-0">20229175</p>
                 </div>
             </div>
 
@@ -46,16 +46,16 @@
             <div class="col-md-6 col-lg-4">
                 <div class="card shadow bio-card p-3">
                     <h5 class="fw-semibold">Kepala Sekolah</h5>
-                    <p class="mb-0">Ibu Rini Listari, S.Pd., M.Pd.</p>
+                    <p class="mb-0">Handoko Budi Setiawan</p>
                 </div>
             </div>
 
             {{-- Gedung Sekolah --}}
             <div class="col-md-6 col-lg-4">
                 <div class="card shadow bio-card p-3">
-                    <h5 class="fw-semibold">Gedung Sekolah 1</h5>
+                    <h5 class="fw-semibold">Tahun Berdiri</h5>
                     <p class="mb-0">
-                        Gedung Mantarena, berlokasi di Jalan Mantarena No. 10.
+                        1981 
                     </p>
                 </div>
             </div>

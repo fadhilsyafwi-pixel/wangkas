@@ -23,7 +23,7 @@ use App\Http\Controllers\CashTransactionDownloadController;
 
 Route::view('/', 'home')->name('home');
 Route::view('/biodata', 'biodata')->name('biodata');
-Route::view('/sejarah', 'sejarah')->name('sejarah');
+Route::view('/fasilitas', 'fasilitas')->name('fasilitas');
 Route::view('/contact', 'contact')->name('contact');
 
 Route::get('/login', Login::class)->middleware('guest')->name('login');

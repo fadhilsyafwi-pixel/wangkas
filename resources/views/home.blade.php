@@ -24,9 +24,9 @@
             <div class="col-md-4 mb-3">
                 <div class="card shadow">
                     <div class="card-body">
-                        <h3>Sejarah</h3>
-                        <p>Sejarah berdirinya sekolah dari awal hingga kini.</p>
-                        <a href="/sejarah" class="btn btn-primary">Buka</a>
+                        <h3>Fasilitas</h3>
+                        <p>Fasilitas SMA Sejahtera 1</p>
+                        <a href="/fasilitas" class="btn btn-primary">Buka</a>
                     </div>
                 </div>
             </div>

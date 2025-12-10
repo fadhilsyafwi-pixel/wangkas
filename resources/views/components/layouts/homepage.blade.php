@@ -9,7 +9,7 @@
 
     <style>
         body {
-            background: url('{{ asset('school-bg.jpg') }}') center/cover no-repeat fixed;
+            background: url('{{ asset('bgsesat.jpg') }}') center/cover no-repeat fixed;
             background-attachment: fixed;
         }
 
@@ -75,7 +75,7 @@
     {{-- NAVBAR --}}
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="/">SMA Negeri 9</a>
+            <a class="navbar-brand fw-bold" href="/">SMA Sejahtera 1 Depok</a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
@@ -84,8 +84,8 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav mx-auto">
                     <li class="nav-item"><a class="nav-link" href="/">Beranda</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/biodata">Biodata</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/sejarah">Sejarah</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/biodata">Bio Sekolah</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/fasilitas">Fasilitas</a></li>
                     <li class="nav-item"><a class="nav-link" href="/contact">Kontak</a></li>
                 </ul>
 
@@ -96,8 +96,8 @@
 
     {{-- HERO --}}
     <section class="hero">
-        <img src="{{ asset('logo-sekolah.png') }}" class="hero-logo" alt="Logo Sekolah">
-        <div class="typing">Selamat Datang di Website Resmi SMA Negeri 9 Kota Bogor</div>
+        <img src="{{ asset('sesatlogo.png') }}" class="hero-logo" alt="Logo Sekolah">
+        <div class="typing">Selamat Datang di Website SMA Sejahtera 1 Depok</div>
     </section>
 
     {{-- KONTEN --}}
@@ -106,7 +106,7 @@
     </main>
 
     <footer class="bg-primary text-light text-center py-3 mt-5">
-        <small>© {{ date('Y') }} SMA Negeri 9 Kota Bogor — Semua Hak Dilindungi</small>
+        <small>© {{ date('Y') }} SMA Sejahtera 1 Depok — Semua Hak Dilindungi</small>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
